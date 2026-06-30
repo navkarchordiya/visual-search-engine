@@ -1,0 +1,9 @@
+{
+  "samples": 120,
+  "image_size": 64,
+  "epochs": 8,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "embedding_dimension": 128,
+  "seed": 42
+}
